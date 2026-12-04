@@ -6,9 +6,9 @@
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
   <title>Best Engineering College | Top Engineering College - Meenakshi Sundararajan Engineering College</title>
   <meta name="description"
-    content="Meenakshi Sundararajan Engineering College in Chennai offers top-quality engineering education with excellent placements and a vibrant campus life. Enroll now.">
+    content="Meenakshi Sundararajan Engineering in Chennai offers top-quality engineering education with excellent placements and a vibrant campus life. Enroll now.">
   <meta name="keywords"
-    content="Top Engineering College in Chennai, Best Engineering College in Tamil Nadu, B.E Admission 2025, Computer Science, ECE, Mechanical, Civil Engineering, MSEC">
+    content="Top Engineering College in Chennai, Best Engineering College in Tamil Nadu, B.E Admission 2026, Computer Science, ECE, Mechanical, Civil Engineering, MSEC">
   <meta name="robots" content="index, follow">
   <meta name="language" content="English">
   <meta name="author" content="Meenakshi Sundararajan Engineering College">
@@ -1663,6 +1663,158 @@
       box-shadow: 0 14px 35px rgba(227, 24, 55, 0.35);
     }
 
+    /* --- List-based Courses Offered --- */
+    .courses-category-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px;
+      align-items: stretch;
+    }
+
+    .course-category-card {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 24px;
+      padding: 28px;
+      box-shadow: 0 12px 35px rgba(36, 63, 90, 0.06);
+      transition: transform .3s ease, box-shadow .3s ease, border-color .3s ease;
+    }
+
+    .course-category-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 20px 42px rgba(36, 63, 90, 0.12);
+      border-color: #cbd5e1;
+    }
+
+    .course-category-heading {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding-bottom: 20px;
+      margin-bottom: 8px;
+      border-bottom: 1px solid #eef2f7;
+    }
+
+    .course-category-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: #ffffff;
+      background: #e31837;
+      font-size: 1.2rem;
+      flex: 0 0 auto;
+    }
+
+    .pg-category .course-category-icon { background: #243f5a; }
+    .phd-category .course-category-icon { background: #0d9488; }
+
+    .course-category-kicker {
+      display: block;
+      color: #e31837;
+      font-size: .7rem;
+      font-weight: 800;
+      letter-spacing: 1.4px;
+      margin-bottom: 3px;
+    }
+
+    .pg-category .course-category-kicker { color: #243f5a; }
+    .phd-category .course-category-kicker { color: #0d9488; }
+
+    .course-category-heading h3 {
+      margin: 0;
+      color: #243f5a;
+      font-size: 1.35rem;
+      font-weight: 800;
+    }
+
+    .course-list { display: flex; flex-direction: column; }
+
+    .course-list-item {
+      display: grid;
+      grid-template-columns: 30px minmax(0, 1fr) auto;
+      align-items: center;
+      gap: 10px;
+      min-height: 62px;
+      padding: 11px 4px;
+      color: #243f5a;
+      text-decoration: none;
+      border-bottom: 1px solid #edf2f7;
+      transition: color .22s ease, transform .22s ease, padding-left .22s ease;
+    }
+
+    .course-list-item:last-child { border-bottom: 0; }
+
+    .course-list-item:hover {
+      color: #e31837;
+      padding-left: 8px;
+    }
+
+    .course-list-number {
+      color: #94a3b8;
+      font-size: .72rem;
+      font-weight: 800;
+      letter-spacing: .4px;
+    }
+
+    .course-list-name {
+      font-size: .94rem;
+      font-weight: 700;
+      line-height: 1.35;
+    }
+
+    .course-list-item > i {
+      color: #94a3b8;
+      font-size: .95rem;
+      transition: transform .22s ease, color .22s ease;
+    }
+
+    .course-list-item:hover > i {
+      color: #e31837;
+      transform: translate(2px, -2px);
+    }
+
+    .course-new-badge {
+      color: #ffffff;
+      background: #e31837;
+      border-radius: 50px;
+      padding: 3px 8px;
+      font-size: .58rem;
+      font-weight: 800;
+      letter-spacing: .7px;
+      white-space: nowrap;
+    }
+
+    .course-category-note {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      margin-top: 15px;
+      padding-top: 14px;
+      border-top: 1px solid #eef2f7;
+      color: #64748b;
+      font-size: .76rem;
+      line-height: 1.5;
+    }
+
+    .course-category-note i { color: #e31837; margin-top: 2px; }
+    .pg-category .course-category-note i { color: #243f5a; }
+    .phd-category .course-category-note i { color: #0d9488; }
+
+    @media (max-width: 1100px) {
+      .courses-category-grid { grid-template-columns: 1fr 1fr; }
+      .phd-category { grid-column: 1 / -1; }
+    }
+
+    @media (max-width: 767px) {
+      .courses-category-grid { grid-template-columns: 1fr; gap: 18px; }
+      .phd-category { grid-column: auto; }
+      .course-category-card { padding: 22px; border-radius: 20px; }
+      .course-list-name { font-size: .9rem; }
+    }
+
     /* Story Card Header Layout */
     .story-card-header {
       display: flex;
@@ -1937,6 +2089,100 @@
     .nh-ticker__scroller {
       animation-duration: 40s !important;
     }
+
+    /* MATLAB Suite menu button */
+    .matlab-suite-menu-item {
+      margin: 8px 0 12px;
+    }
+
+    .matlab-suite-menu-btn {
+      display: flex;
+      align-items: center;
+      justify-content: flex-start;
+      width: 100%;
+      padding: 11px 16px;
+      border-radius: 10px;
+      background: #243f5a;
+      color: #ffffff !important;
+      font-weight: 700;
+      text-decoration: none;
+      transition: all 0.25s ease;
+      box-shadow: 0 6px 16px rgba(36, 63, 90, 0.18);
+    }
+
+    .matlab-suite-menu-btn:hover {
+      background: #e31837;
+      color: #ffffff !important;
+      transform: translateY(-1px);
+      box-shadow: 0 8px 20px rgba(227, 24, 55, 0.22);
+    }
+
+
+    /* Homepage video + hero banners marquee */
+    #hero .homepage-marquee {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      z-index: 0;
+      background: #000;
+    }
+
+    #hero .homepage-marquee-track {
+      display: flex;
+      width: max-content;
+      height: 100%;
+      animation: homepageMarquee 48s linear infinite;
+      will-change: transform;
+    }
+
+    #hero .homepage-marquee:hover .homepage-marquee-track {
+      animation-play-state: paused;
+    }
+
+    #hero .homepage-marquee-slide {
+      position: relative;
+      flex: 0 0 100vw;
+      width: 100vw;
+      height: 100%;
+      overflow: hidden;
+      background: #000;
+    }
+
+    #hero .homepage-marquee-slide video,
+    #hero .homepage-marquee-slide img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+    }
+
+    #hero .homepage-marquee-slide img {
+      background: #fff;
+    }
+
+    #hero .hero-container > .container.tochange {
+      position: relative;
+      z-index: 2;
+      pointer-events: none;
+    }
+
+    @keyframes homepageMarquee {
+      from {
+        transform: translateX(0);
+      }
+      to {
+        transform: translateX(-300vw);
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      #hero .homepage-marquee-track {
+        animation: none;
+      }
+    }
   </style>
 </head>
 
@@ -1972,17 +2218,9 @@
         </ul>
       </li>
 
-      <!-- Centres of Excellence Dropdown -->
-      <li class="custom-dropdown">
-        <a href="javascript:void(0);" class="dropdown-toggle" data-target="centresDropdown">Centres of Excellence</a>
-        <ul id="centresDropdown" class="custom-dropdown-content">
-          <li class="noline"><a href="msiic.html">MSIIC</a></li>
-          <li class="noline"><a href="msciic.html">MSCIIC</a></li>
-          <li class="noline"><a href="mscdc.html">MSCDC</a></li>
-          <li class="noline"><a href="research.html">Research</a></li>
-          <li class="noline mb-2"><a href="IIC.html">IIC</a></li>
-        </ul>
-      </li>
+      <!-- Industry Centres -->
+      <li><a href="industrycentres.html">Industry Centres</a></li>
+      <li><a href="research.html">Research</a></li>
 
       <li class="custom-dropdown">
         <a class="dropdown-toggle" href="javascript:void(0);" data-target="erp">
@@ -2003,6 +2241,7 @@
           <li class="noline"><a href="students-life.html">Student Life</a></li>
           <li class="noline"><a href="competitions.html">Competitions</a></li>
           <li class="noline"><a href="sportsevents.html">Sports</a></li>
+          <li class="noline"><a href="studentachievements.html">MSECian Achievements</a></li>
           <li class="noline mb-2"><a href="news.html">News and Events</a></li>
         </ul>
       </li>
@@ -2088,16 +2327,11 @@
                   <li><a class="dropdown-item" href="./coe.html" target="_blank">Controller Of Examinations</a></li>
                 </ul>
               </li>
-              <li class="nav-item dropdown">
-                <a href="#" class="nav-link dropdown-toggle" role="button" aria-expanded="false">
-                  Centres of Excellence </a>
-                <ul class="dropdown-menu">
-                  <li><a class="dropdown-item" href="msiic.html">MSIIC</a></li>
-                  <li><a class="dropdown-item" href="msciic.html">MSCIIC</a></li>
-                  <li><a class="dropdown-item" href="mscdc.html">MSCDC</a></li>
-                  <li><a class="dropdown-item" href="IIC.html">IIC</a></li>
-                  <li><a class="dropdown-item" href="research.html">Research</a></li>
-                </ul>
+              <li>
+                <a class="nav-link" href="industrycentres.html">Industry Centres</a>
+              </li>
+              <li>
+                <a class="nav-link" href="research.html">Research</a>
               </li>
 
               <li class="nav-item dropdown">
@@ -2136,7 +2370,7 @@
                 </a>
                 <ul class="dropdown-menu">
                   <li><a class="dropdown-item" href="admissions.html" target="_blank">Admissions</a></li>
-                  <li><a class="dropdown-item" href="./College_Brochure_2025-26.pdf" target="_blank">Brochure</a></li>
+                  <li><a class="dropdown-item" href="./MSEC BROCHURE 2026.pdf" target="_blank">Brochure</a></li>
                 </ul>
               </li>
               <li class="nav-item dropdown">
@@ -2147,6 +2381,7 @@
                   <li><a class="dropdown-item" href="./students-life.html">Students Life</a></li>
                   <li><a class="dropdown-item" href="./competitions.html">Competitions</a></li>
                   <li><a class="dropdown-item" href="./sportsevents.html">Sports</a></li>
+                  <li><a class="dropdown-item" href="./studentachievements.html">MSECian Achievements</a></li>
                   <li><a class="dropdown-item" href="./news.html">News & Events</a></li>
 
 
@@ -2167,6 +2402,13 @@
                   </li>
                 </ul>
               </li>
+              <li class="nav-item matlab-suite-menu-item">
+                <a href="https://in.mathworks.com/academia/tah-portal/meenakshi-sundararajan-engineering-college-31703936.html"
+                  class="matlab-suite-menu-btn" target="_blank" rel="noopener noreferrer">
+                  <i class="bi bi-grid-3x3-gap-fill me-2"></i>Matlab Suite
+                </a>
+              </li>
+
               <li><a class="nav-link" href="./StudentVerificationForm.pdf" target="_blank">Students Verification
                   form</a></li>
               <li><a class="nav-link" href="https://www.onlinesbi.sbi/sbicollect/icollecthome.htm?corpID=2462563"
@@ -2188,9 +2430,9 @@
   <a href="https://msec.edu.in/coe.html" target="_blank" class="result-btn">Result Announcement</a>
   <main class="main">
     <!-- <div class="admission-toggle" id="admissionToggle">
-  <a href="/admission2025" class="admission-label" id="admissionToggleBtn">
+  <a href="./admission2026/index.html" class="admission-label" id="admissionToggleBtn">
     <i class="bi bi-info-circle me-2 icon-only"></i>
-    <span class="label-text">Admission 2025</span>
+    <span class="label-text">Admission 2026</span>
   </a>
 </div> -->
 
@@ -2198,12 +2440,33 @@
     <section id="hero" class="hero section dark-background">
 
       <div class="hero-container">
-        <div class="video-wrapper d-none d-lg-block">
-          <video autoplay muted loop playsinline class="homepage-video">
-            <source src="./assets/videos/Walkthrough (1).mp4" type="video/mp4">
-            Your browser does not support the video tag.
-          </video>
+        <div class="homepage-marquee d-none d-lg-block" aria-label="Homepage highlights">
+          <div class="homepage-marquee-track">
+            <div class="homepage-marquee-slide">
+              <video autoplay muted loop playsinline class="homepage-video">
+                <source src="./assets/videos/Walkthrough (1).mp4" type="video/mp4">
+                Your browser does not support the video tag.
+              </video>
+            </div>
+            <div class="homepage-marquee-slide">
+              <img src="./assets/img/hero-banners/ICTAGI-2026.jpeg" alt="ICTAGI 2026 International Conference" loading="eager">
+            </div>
+            <div class="homepage-marquee-slide">
+              <img src="./assets/img/hero-banners/IAICRIES-2026.png" alt="IAICRIES 2026 National Seminar" loading="eager">
+            </div>
 
+            <div class="homepage-marquee-slide" aria-hidden="true">
+              <video autoplay muted loop playsinline class="homepage-video">
+                <source src="./assets/videos/Walkthrough (1).mp4" type="video/mp4">
+              </video>
+            </div>
+            <div class="homepage-marquee-slide" aria-hidden="true">
+              <img src="./assets/img/hero-banners/ICTAGI-2026.jpeg" alt="" loading="eager">
+            </div>
+            <div class="homepage-marquee-slide" aria-hidden="true">
+              <img src="./assets/img/hero-banners/IAICRIES-2026.png" alt="" loading="eager">
+            </div>
+          </div>
         </div>
         <div class="container tochange">
           <div class="row h-100 align-items-m-center justify-content-start">
@@ -2215,58 +2478,8 @@
                 </div>
               </div>
             </div>
-            <div class="col-lg-5 d-none d-md-block my-4 my-md-0" data-aos="zoom-out" data-aos-delay="200">
-              <div class="stats-card">
-                <div class="stats-header">
-                  <h2>Why Choose Us</h2>
-                  <div class="decoration-line"></div>
-                </div>
-                <div class="stats-grid">
-                  <div class="stat-item">
-                    <div class="stat-icon">
-                      <i class="bi bi-trophy-fill"></i>
-                    </div>
-                    <div class="stat-content">
-                      <h3>90.58%</h3>
-                      <p>Placement Records</p>
-                    </div>
-                  </div>
-                  <div class="stat-item">
-                    <div class="stat-icon">
-                      <i class="bi bi-globe"></i>
-                    </div>
-                    <div class="stat-content">
-                      <h3>22</h3>
-                      <p>Highest LPA</p>
-                    </div>
-                  </div>
-                  <div class="stat-item">
-                    <div class="stat-icon">
-                      <i class="bi bi-mortarboard"></i>
-                    </div>
-                    <div class="stat-content">
-                      <h3>368+</h3>
-                      <p>Total Offers</p>
-                    </div>
-                  </div>
-                  <div class="stat-item">
-                    <div class="stat-icon">
-                      <i class="bi bi-building"></i>
-                    </div>
-                    <div class="stat-content">
-                      <h3>53+</h3>
-                      <p>Dream Offers</p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
           </div>
         </div>
-
-
-
-
       </div>
 
       <div class="event-ticker bg-white">
@@ -2313,6 +2526,10 @@
             <a class="nh-ticker-link" href="./internationalconference/">Learn More <i class="bi bi-arrow-right-short"></i></a>
           </span>
           <span class="nh-ticker__item">
+            🌿 <strong>IAICRIES 2026</strong> &mdash; National Seminar on AI for Climate-Resilient Infrastructure &amp; Environmental Sustainability
+            <a class="nh-ticker-link" href="news.html">Learn More <i class="bi bi-arrow-right-short"></i></a>
+          </span>
+          <span class="nh-ticker__item">
             ✨ <strong>Campus Highlights &amp; Events</strong> &mdash; Discover Fests, Workshops &amp; Student Clubs
             <a class="nh-ticker-link" href="news.html">Explore Events <i class="bi bi-arrow-right-short"></i></a>
           </span>
@@ -2333,6 +2550,10 @@
           <span class="nh-ticker__item">
             🌐 <strong>International Conference 2026</strong> &mdash; Connecting Global Researchers &amp; Industry Leaders
             <a class="nh-ticker-link" href="./internationalconference/">Learn More <i class="bi bi-arrow-right-short"></i></a>
+          </span>
+          <span class="nh-ticker__item">
+            🌿 <strong>IAICRIES 2026</strong> &mdash; National Seminar on AI for Climate-Resilient Infrastructure &amp; Environmental Sustainability
+            <a class="nh-ticker-link" href="news.html">Learn More <i class="bi bi-arrow-right-short"></i></a>
           </span>
           <span class="nh-ticker__item">
             ✨ <strong>Campus Highlights &amp; Events</strong> &mdash; Discover Fests, Workshops &amp; Student Clubs
@@ -2639,13 +2860,13 @@
               <button type="button" data-bs-target="#upcomingEventsCarousel" data-bs-slide-to="0" class="active"
                 aria-current="true" aria-label="Event 1: International Conference"></button>
               <button type="button" data-bs-target="#upcomingEventsCarousel" data-bs-slide-to="1"
-                aria-label="Event 2: Aarambam"></button>
+                aria-label="Event 2: Euphoria"></button>
               <button type="button" data-bs-target="#upcomingEventsCarousel" data-bs-slide-to="2"
-                aria-label="Event 3: Euphoria"></button>
+                aria-label="Event 3: Alumni Meet"></button>
               <button type="button" data-bs-target="#upcomingEventsCarousel" data-bs-slide-to="3"
-                aria-label="Event 4: Graduation"></button>
+                aria-label="Event 4: 5TH Research Summit"></button>
               <button type="button" data-bs-target="#upcomingEventsCarousel" data-bs-slide-to="4"
-                aria-label="Event 5: Alumni Meet"></button>
+                aria-label="Event 5: IAICRIES 2026"></button>
             </div>
 
             <div class="carousel-inner">
@@ -2655,7 +2876,7 @@
                 <div class="upcoming-event-slide row align-items-center g-4">
                   <div class="col-lg-5">
                     <div class="upcoming-poster-box">
-                      <img src="./assets/img/international-conference.jpeg" class="upcoming-event-poster"
+                      <img src="./assets/img/international-conference2.jpeg" class="upcoming-event-poster"
                         alt="International Conference 2026">
                     </div>
                   </div>
@@ -2675,39 +2896,7 @@
                 </div>
               </div>
 
-              <!-- Slide 2: Aarambam -->
-              <div class="carousel-item">
-                <div class="upcoming-event-slide row align-items-center g-4">
-                  <div class="col-lg-5">
-                    <div class="upcoming-poster-box">
-                      <img src="assets/img/upcoming-aarambam.jpeg" class="upcoming-event-poster"
-                        alt="Aarambham – A New Beginning">
-                    </div>
-                  </div>
-                  <div class="col-lg-7 d-flex flex-column justify-content-center">
-                    <div>
-                      <span class="upcoming-event-badge"><i class="bi bi-stars"></i> ORIENTATION DAY</span>
-                    </div>
-                    <h3>Aarambham – A New Beginning</h3>
-                    <div class="upcoming-event-date"><i class="bi bi-clock-history"></i> Orientation Day</div>
-                    <p><strong>Aarambham</strong>, the Orientation Day, marks the beginning of an exciting new chapter
-                      for our students. It is a warm welcome into a vibrant learning community where new faces become
-                      friends, curiosity becomes possibility, and every new experience opens the door to something
-                      greater.</p>
-                    <p class="mb-2">Designed to help students connect, explore and feel at home, Aarambham sets the
-                      stage for a journey filled with learning, discovery, collaboration and growth.</p>
-                    <p class="fw-bold mb-3" style="color: #243f5a;">Come, begin your journey. Come, be part of something
-                      new.</p>
-                    <div>
-                      <a href="news.html" class="upcoming-event-btn">
-                        <span>Explore Orientation</span> <i class="bi bi-arrow-right"></i>
-                      </a>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Slide 3: Euphoria -->
+              <!-- Slide 2: Euphoria -->
               <div class="carousel-item">
                 <div class="upcoming-event-slide row align-items-center g-4">
                   <div class="col-lg-5">
@@ -2727,40 +2916,14 @@
                       and celebrate the vibrant student culture of MSEC.</p>
                     <div>
                       <a href="news.html" class="upcoming-event-btn">
-                        <span>Explore Fest</span> <i class="bi bi-arrow-right"></i>
+                        <span>Event Details</span> <i class="bi bi-arrow-right"></i>
                       </a>
                     </div>
                   </div>
                 </div>
               </div>
 
-              <!-- Slide 4: Graduation Day -->
-              <div class="carousel-item">
-                <div class="upcoming-event-slide row align-items-center g-4">
-                  <div class="col-lg-5">
-                    <div class="upcoming-poster-box">
-                      <img src="./assets/img/upcoming-graduation.webp" class="upcoming-event-poster"
-                        alt="MSEC Graduation Day - Batch of 2021-25">
-                    </div>
-                  </div>
-                  <div class="col-lg-7 d-flex flex-column justify-content-center">
-                    <div>
-                      <span class="upcoming-event-badge"><i class="bi bi-mortarboard-fill"></i> ACADEMIC CEREMONY</span>
-                    </div>
-                    <h3>Graduation Day</h3>
-                    <div class="upcoming-event-date"><i class="bi bi-clock-history"></i> MSEC Batch of 2021–25</div>
-                    <p>Honoring academic dedication, perseverance, and achievements. Celebrating our graduating
-                      engineers as they step forward into successful global careers.</p>
-                    <div>
-                      <a href="news.html" class="upcoming-event-btn">
-                        <span>Graduation Details</span> <i class="bi bi-arrow-right"></i>
-                      </a>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Slide 5: Alumni Meet -->
+              <!-- Slide 4: Alumni Meet -->
               <div class="carousel-item">
                 <div class="upcoming-event-slide row align-items-center g-4">
                   <div class="col-lg-5">
@@ -2779,7 +2942,58 @@
                       and strengthen our global alumni network.</p>
                     <div>
                       <a href="alumni.html" class="upcoming-event-btn">
-                        <span>Alumni Details</span> <i class="bi bi-arrow-right"></i>
+                        <span>Event Details</span> <i class="bi bi-arrow-right"></i>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Slide 5: 5TH Research Summit -->
+              <div class="carousel-item">
+                <div class="upcoming-event-slide row align-items-center g-4">
+                  <div class="col-lg-5">
+                    <div class="upcoming-poster-box">
+                      <img src="./assets/img/researchsummit5.jpeg" class="upcoming-event-poster"
+                        alt="5TH Research Summit - 10th October 2026">
+                    </div>
+                  </div>
+                  <div class="col-lg-7 d-flex flex-column justify-content-center">
+                    <div>
+                      <span class="upcoming-event-badge"><i class="bi bi-lightbulb-fill"></i> RESEARCH SUMMIT</span>
+                    </div>
+                    <h3>5TH Research Summit</h3>
+                    <div class="upcoming-event-date"><i class="bi bi-calendar-event"></i> 10th October 2026 &nbsp; | &nbsp; 8:30 A.M.</div>
+                    <p>Exploring ideas, driving innovation, and shaping a better tomorrow. Join the Fifth Research Summit at KRS Hall and be part of an inspiring research and innovation gathering.</p>
+                    <div>
+                      <a href="news.html" class="upcoming-event-btn">
+                        <span>Event Details</span> <i class="bi bi-arrow-right"></i>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Slide 5: IAICRIES 2026 -->
+              <div class="carousel-item">
+                <div class="upcoming-event-slide row align-items-center g-4">
+                  <div class="col-lg-5">
+                    <div class="upcoming-poster-box">
+                      <img src="./assets/img/IAICRIES 26.png" class="upcoming-event-poster"
+                        alt="IAICRIES 2026 - National Seminar on Integrating Artificial Intelligence for Climate-Resilient Infrastructure & Environmental Sustainability">
+                    </div>
+                  </div>
+                  <div class="col-lg-7 d-flex flex-column justify-content-center">
+                    <div>
+                      <span class="upcoming-event-badge"><i class="bi bi-globe2"></i> NATIONAL SEMINAR</span>
+                    </div>
+                    <h3>IAICRIES 2026</h3>
+                    <div class="upcoming-event-date"><i class="bi bi-calendar-event"></i> 29 &amp; 30 September 2026</div>
+                    <p><strong>National Seminar on Integrating Artificial Intelligence (AI) for Climate-Resilient Infrastructure &amp; Environmental Sustainability.</strong></p>
+                    <p>Keynote sessions by eminent experts, poster competition, and quiz competition.</p>
+                    <div>
+                      <a href="news.html" class="upcoming-event-btn">
+                        <span>Event Details</span> <i class="bi bi-arrow-right"></i>
                       </a>
                     </div>
                   </div>
@@ -2945,311 +3159,115 @@
 
     </section><!-- /Testimonials Section -->
 
-    <!-- Featured Programs Section -->
+    <!-- Courses Offered Section -->
     <section id="featured-programs" class="featured-programs-section section">
-
       <div class="container section-title" data-aos="fade-up">
         <span class="courses-eyebrow">ACADEMIC EXCELLENCE</span>
         <h2>Courses Offered</h2>
-        <p>Explore all undergraduate and postgraduate engineering departments at MSEC.</p>
+        <p>Explore our undergraduate, postgraduate and Ph.D. programmes. Select a course to view its dedicated department page.</p>
       </div>
 
       <div class="container" data-aos="fade-up" data-aos-delay="100">
-        <div class="row g-4">
+        <div class="courses-category-grid">
 
-          <!-- 1. Artificial Intelligence & Data Science (UG) -->
-          <div class="col-xl-3 col-lg-4 col-md-6">
-            <article class="course-card-compact">
-              <div class="course-compact-img">
-                <img src="assets/img/aidsdepart.webp" alt="Artificial Intelligence and Data Science" loading="lazy">
-                <span class="course-degree-badge ug">B.TECH</span>
-                <span class="course-duration-badge"><i class="bi bi-clock"></i> 4 YRS</span>
+          <!-- UG Courses -->
+          <div class="course-category-card ug-category">
+            <div class="course-category-heading">
+              <span class="course-category-icon"><i class="bi bi-mortarboard-fill"></i></span>
+              <div>
+                <span class="course-category-kicker">UNDERGRADUATE</span>
+                <h3>UG Courses</h3>
               </div>
-              <div class="course-compact-body">
-                <h4>Artificial Intelligence &amp; Data Science</h4>
-                <p>Machine learning, data analytics, deep learning &amp; intelligent computing systems.</p>
-                <a href="aids.html" target="_blank" class="course-compact-btn">
-                  <span>Explore Department</span> <i class="bi bi-arrow-right"></i>
-                </a>
-              </div>
-            </article>
+            </div>
+            <div class="course-list">
+              <a href="aids.html" class="course-list-item">
+                <span class="course-list-number">01</span><span class="course-list-name">Artificial Intelligence &amp; Data Science</span><i class="bi bi-arrow-up-right"></i>
+              </a>
+              <a href="aiml.html" class="course-list-item new-course">
+                <span class="course-list-number">02</span><span class="course-list-name">Artificial Intelligence and Machine Learning</span><span class="course-new-badge">NEW</span><i class="bi bi-arrow-up-right"></i>
+              </a>
+              <a href="civil.html" class="course-list-item">
+                <span class="course-list-number">03</span><span class="course-list-name">Civil Engineering</span><i class="bi bi-arrow-up-right"></i>
+              </a>
+              <a href="computerscience.html" class="course-list-item">
+                <span class="course-list-number">04</span><span class="course-list-name">Computer Science &amp; Engineering</span><i class="bi bi-arrow-up-right"></i>
+              </a>
+              <a href="cybersec.html" class="course-list-item new-course">
+                <span class="course-list-number">05</span><span class="course-list-name">Computer Science &amp; Engineering (Cybersecurity)</span><span class="course-new-badge">NEW</span><i class="bi bi-arrow-up-right"></i>
+              </a>
+              <a href="eee.html" class="course-list-item">
+                <span class="course-list-number">06</span><span class="course-list-name">Electrical &amp; Electronics Engineering</span><i class="bi bi-arrow-up-right"></i>
+              </a>
+              <a href="ece.html" class="course-list-item">
+                <span class="course-list-number">07</span><span class="course-list-name">Electronics &amp; Communication Engineering</span><i class="bi bi-arrow-up-right"></i>
+              </a>
+              <a href="informationtechnology.html" class="course-list-item">
+                <span class="course-list-number">08</span><span class="course-list-name">Information Technology</span><i class="bi bi-arrow-up-right"></i>
+              </a>
+              <a href="mech.html" class="course-list-item">
+                <span class="course-list-number">09</span><span class="course-list-name">Mechanical Engineering</span><i class="bi bi-arrow-up-right"></i>
+              </a>
+              <a href="humanitiesscience.html" class="course-list-item">
+                <span class="course-list-number">10</span><span class="course-list-name">Science &amp; Humanities</span><i class="bi bi-arrow-up-right"></i>
+              </a>
+            </div>
           </div>
 
-          <!-- 2. Civil Engineering (UG) -->
-          <div class="col-xl-3 col-lg-4 col-md-6">
-            <article class="course-card-compact">
-              <div class="course-compact-img">
-                <img src="assets/img/civildept.jpg" alt="Civil Engineering" loading="lazy">
-                <span class="course-degree-badge ug">B.E.</span>
-                <span class="course-duration-badge"><i class="bi bi-clock"></i> 4 YRS</span>
+          <!-- PG Courses -->
+          <div class="course-category-card pg-category">
+            <div class="course-category-heading">
+              <span class="course-category-icon"><i class="bi bi-book-half"></i></span>
+              <div>
+                <span class="course-category-kicker">POSTGRADUATE</span>
+                <h3>PG Courses</h3>
               </div>
-              <div class="course-compact-body">
-                <h4>Civil Engineering</h4>
-                <p>Structural engineering, smart city planning, surveying &amp; sustainable infrastructure.</p>
-                <a href="civil.html" target="_blank" class="course-compact-btn">
-                  <span>Explore Department</span> <i class="bi bi-arrow-right"></i>
-                </a>
-              </div>
-            </article>
+            </div>
+            <div class="course-list">
+              <a href="csepostgraduate.html" class="course-list-item">
+                <span class="course-list-number">01</span><span class="course-list-name">M.E. Computer Science &amp; Engineering</span><i class="bi bi-arrow-up-right"></i>
+              </a>
+              <a href="civilpostgraduate.html" class="course-list-item">
+                <span class="course-list-number">02</span><span class="course-list-name">M.E. Construction Engineering &amp; Management</span><i class="bi bi-arrow-up-right"></i>
+              </a>
+              <a href="mechpostgraduate.html" class="course-list-item">
+                <span class="course-list-number">03</span><span class="course-list-name">M.E. Energy Engineering</span><i class="bi bi-arrow-up-right"></i>
+              </a>
+            </div>
+            <div class="course-category-note"><i class="bi bi-info-circle"></i> Click any programme to open its dedicated page.</div>
           </div>
 
-          <!-- 3. Computer Science & Engineering (UG) -->
-          <div class="col-xl-3 col-lg-4 col-md-6">
-            <article class="course-card-compact">
-              <div class="course-compact-img">
-                <img src="assets/img/csedepart.webp" alt="Computer Science and Engineering" loading="lazy">
-                <span class="course-degree-badge ug">B.E.</span>
-                <span class="course-duration-badge"><i class="bi bi-clock"></i> 4 YRS</span>
+          <!-- PhD Courses -->
+          <div class="course-category-card phd-category">
+            <div class="course-category-heading">
+              <span class="course-category-icon"><i class="bi bi-lightbulb-fill"></i></span>
+              <div>
+                <span class="course-category-kicker">RESEARCH</span>
+                <h3>Ph.D. Courses</h3>
               </div>
-              <div class="course-compact-body">
-                <h4>Computer Science &amp; Engineering</h4>
-                <p>Algorithms, software design, cloud computing &amp; hands-on coding innovation.</p>
-                <a href="computerscience.html" target="_blank" class="course-compact-btn">
-                  <span>Explore Department</span> <i class="bi bi-arrow-right"></i>
-                </a>
-              </div>
-            </article>
-          </div>
-
-          <!-- 4. Electrical & Electronics Engineering (UG) -->
-          <div class="col-xl-3 col-lg-4 col-md-6">
-            <article class="course-card-compact">
-              <div class="course-compact-img">
-                <img src="assets/img/eeedepart.webp" alt="Electrical and Electronics Engineering" loading="lazy">
-                <span class="course-degree-badge ug">B.E.</span>
-                <span class="course-duration-badge"><i class="bi bi-clock"></i> 4 YRS</span>
-              </div>
-              <div class="course-compact-body">
-                <h4>Electrical &amp; Electronics Engineering</h4>
-                <p>Power systems, renewable energy, smart grids &amp; industrial control automation.</p>
-                <a href="eee.html" target="_blank" class="course-compact-btn">
-                  <span>Explore Department</span> <i class="bi bi-arrow-right"></i>
-                </a>
-              </div>
-            </article>
-          </div>
-
-          <!-- 5. Electronics & Communication Engineering (UG) -->
-          <div class="col-xl-3 col-lg-4 col-md-6">
-            <article class="course-card-compact">
-              <div class="course-compact-img">
-                <img src="assets/img/ece.webp" alt="Electronics and Communication Engineering" loading="lazy">
-                <span class="course-degree-badge ug">B.E.</span>
-                <span class="course-duration-badge"><i class="bi bi-clock"></i> 4 YRS</span>
-              </div>
-              <div class="course-compact-body">
-                <h4>Electronics &amp; Communication</h4>
-                <p>VLSI design, embedded systems, signal processing &amp; wireless communications.</p>
-                <a href="ece.html" target="_blank" class="course-compact-btn">
-                  <span>Explore Department</span> <i class="bi bi-arrow-right"></i>
-                </a>
-              </div>
-            </article>
-          </div>
-
-          <!-- 6. Information Technology (UG) -->
-          <div class="col-xl-3 col-lg-4 col-md-6">
-            <article class="course-card-compact">
-              <div class="course-compact-img">
-                <img src="assets/img/itdepart.webp" alt="Information Technology" loading="lazy">
-                <span class="course-degree-badge ug">B.TECH</span>
-                <span class="course-duration-badge"><i class="bi bi-clock"></i> 4 YRS</span>
-              </div>
-              <div class="course-compact-body">
-                <h4>Information Technology</h4>
-                <p>Web technologies, cybersecurity, database management &amp; enterprise software.</p>
-                <a href="informationtechnology.html" target="_blank" class="course-compact-btn">
-                  <span>Explore Department</span> <i class="bi bi-arrow-right"></i>
-                </a>
-              </div>
-            </article>
-          </div>
-
-          <!-- 7. Mechanical Engineering (UG) -->
-          <div class="col-xl-3 col-lg-4 col-md-6">
-            <article class="course-card-compact">
-              <div class="course-compact-img">
-                <img src="assets/img/mechdept.webp" alt="Mechanical Engineering" loading="lazy">
-                <span class="course-degree-badge ug">B.E.</span>
-                <span class="course-duration-badge"><i class="bi bi-clock"></i> 4 YRS</span>
-              </div>
-              <div class="course-compact-body">
-                <h4>Mechanical Engineering</h4>
-                <p>Thermal engineering, CAD/CAM, robotics &amp; advanced manufacturing processes.</p>
-                <a href="mech.html" target="_blank" class="course-compact-btn">
-                  <span>Explore Department</span> <i class="bi bi-arrow-right"></i>
-                </a>
-              </div>
-            </article>
-          </div>
-
-          <!-- 8. Science & Humanities (UG) -->
-          <div class="col-xl-3 col-lg-4 col-md-6">
-            <article class="course-card-compact">
-              <div class="course-compact-img">
-                <img src="assets/img/humanscience.webp" alt="Science and Humanities" loading="lazy">
-                <span class="course-degree-badge ug">S&amp;H</span>
-                <span class="course-duration-badge"><i class="bi bi-clock"></i> DEPT</span>
-              </div>
-              <div class="course-compact-body">
-                <h4>Science &amp; Humanities</h4>
-                <p>Fundamental physics, chemistry, mathematics &amp; professional communication.</p>
-                <a href="humanitiesscience.html" target="_blank" class="course-compact-btn">
-                  <span>Explore Department</span> <i class="bi bi-arrow-right"></i>
-                </a>
-              </div>
-            </article>
-          </div>
-
-          <!-- 9. M.E. Computer Science & Engineering (PG) -->
-          <div class="col-xl-3 col-lg-4 col-md-6">
-            <article class="course-card-compact">
-              <div class="course-compact-img">
-                <img src="assets/img/cselab1.webp" alt="M.E. Computer Science and Engineering" loading="lazy">
-                <span class="course-degree-badge pg">M.E.</span>
-                <span class="course-duration-badge"><i class="bi bi-clock"></i> 2 YRS</span>
-              </div>
-              <div class="course-compact-body">
-                <h4>M.E. Computer Science &amp; Engg.</h4>
-                <p>Advanced algorithms, distributed systems, AI research &amp; cybersecurity.</p>
-                <a href="csepostgraduate.html" target="_blank" class="course-compact-btn">
-                  <span>Explore Department</span> <i class="bi bi-arrow-right"></i>
-                </a>
-              </div>
-            </article>
-          </div>
-
-          <!-- 10. M.E. Construction Engineering & Management (PG) -->
-          <div class="col-xl-3 col-lg-4 col-md-6">
-            <article class="course-card-compact">
-              <div class="course-compact-img">
-                <img src="assets/img/civildept.webp" alt="M.E. Construction Engineering and Management" loading="lazy">
-                <span class="course-degree-badge pg">M.E.</span>
-                <span class="course-duration-badge"><i class="bi bi-clock"></i> 2 YRS</span>
-              </div>
-              <div class="course-compact-body">
-                <h4>M.E. Construction Management</h4>
-                <p>Infrastructure project leadership, BIM &amp; modern construction practices.</p>
-                <a href="civilpostgraduate.html" target="_blank" class="course-compact-btn">
-                  <span>Explore Department</span> <i class="bi bi-arrow-right"></i>
-                </a>
-              </div>
-            </article>
-          </div>
-
-          <!-- 11. M.E. Energy Engineering (PG) -->
-          <div class="col-xl-3 col-lg-4 col-md-6">
-            <article class="course-card-compact">
-              <div class="course-compact-img">
-                <img src="assets/img/besteeedesk.webp" alt="M.E. Energy Engineering" loading="lazy">
-                <span class="course-degree-badge pg">M.E.</span>
-                <span class="course-duration-badge"><i class="bi bi-clock"></i> 2 YRS</span>
-              </div>
-              <div class="course-compact-body">
-                <h4>M.E. Energy Engineering</h4>
-                <p>Renewable energy systems, energy auditing, solar technology &amp; sustainability.</p>
-                <a href="mechpostgraduate.html" target="_blank" class="course-compact-btn">
-                  <span>Explore Department</span> <i class="bi bi-arrow-right"></i>
-                </a>
-              </div>
-            </article>
-          </div>
-
-          <!-- 12. Ph.D. Civil Engineering -->
-          <div class="col-xl-3 col-lg-4 col-md-6">
-            <article class="course-card-compact">
-              <div class="course-compact-img">
-                <img src="assets/img/bestcivildesk.webp" alt="Ph.D. Civil Engineering" loading="lazy">
-                <span class="course-degree-badge phd">Ph.D.</span>
-                <span class="course-duration-badge"><i class="bi bi-clock"></i> RESEARCH</span>
-              </div>
-              <div class="course-compact-body">
-                <h4>Ph.D. Civil Engineering</h4>
-                <p>Anna University Recognized Research Center in structural &amp; environmental engineering.</p>
-                <a href="civil.html" target="_blank" class="course-compact-btn">
-                  <span>Explore Department</span> <i class="bi bi-arrow-right"></i>
-                </a>
-              </div>
-            </article>
-          </div>
-
-          <!-- 13. Ph.D. Computer Science & Engineering -->
-          <div class="col-xl-3 col-lg-4 col-md-6">
-            <article class="course-card-compact">
-              <div class="course-compact-img">
-                <img src="assets/img/bestcsedesk.webp" alt="Ph.D. Computer Science and Engineering" loading="lazy">
-                <span class="course-degree-badge phd">Ph.D.</span>
-                <span class="course-duration-badge"><i class="bi bi-clock"></i> RESEARCH</span>
-              </div>
-              <div class="course-compact-body">
-                <h4>Ph.D. Computer Science &amp; Engg.</h4>
-                <p>Anna University Recognized Research Center in AI, machine learning &amp; computing.</p>
-                <a href="computerscience.html" target="_blank" class="course-compact-btn">
-                  <span>Explore Department</span> <i class="bi bi-arrow-right"></i>
-                </a>
-              </div>
-            </article>
-          </div>
-
-          <!-- 14. Ph.D. Electrical & Electronics Engineering -->
-          <div class="col-xl-3 col-lg-4 col-md-6">
-            <article class="course-card-compact">
-              <div class="course-compact-img">
-                <img src="assets/img/eee vr 1.webp" alt="Ph.D. Electrical and Electronics Engineering" loading="lazy">
-                <span class="course-degree-badge phd">Ph.D.</span>
-                <span class="course-duration-badge"><i class="bi bi-clock"></i> RESEARCH</span>
-              </div>
-              <div class="course-compact-body">
-                <h4>Ph.D. Electrical &amp; Electronics</h4>
-                <p>Anna University Recognized Research Center in smart grids, power &amp; EV systems.</p>
-                <a href="eee.html" target="_blank" class="course-compact-btn">
-                  <span>Explore Department</span> <i class="bi bi-arrow-right"></i>
-                </a>
-              </div>
-            </article>
-          </div>
-
-          <!-- 15. Ph.D. Electronics & Communication Engineering -->
-          <div class="col-xl-3 col-lg-4 col-md-6">
-            <article class="course-card-compact">
-              <div class="course-compact-img">
-                <img src="assets/img/bestecedesk.webp" alt="Ph.D. Electronics and Communication Engineering" loading="lazy">
-                <span class="course-degree-badge phd">Ph.D.</span>
-                <span class="course-duration-badge"><i class="bi bi-clock"></i> RESEARCH</span>
-              </div>
-              <div class="course-compact-body">
-                <h4>Ph.D. Electronics &amp; Comm.</h4>
-                <p>Anna University Recognized Research Center in VLSI design, embedded systems &amp; IoT.</p>
-                <a href="ece.html" target="_blank" class="course-compact-btn">
-                  <span>Explore Department</span> <i class="bi bi-arrow-right"></i>
-                </a>
-              </div>
-            </article>
-          </div>
-
-          <!-- 16. Ph.D. Mechanical Engineering -->
-          <div class="col-xl-3 col-lg-4 col-md-6">
-            <article class="course-card-compact">
-              <div class="course-compact-img">
-                <img src="assets/img/topmechdesk.webp" alt="Ph.D. Mechanical Engineering" loading="lazy">
-                <span class="course-degree-badge phd">Ph.D.</span>
-                <span class="course-duration-badge"><i class="bi bi-clock"></i> RESEARCH</span>
-              </div>
-              <div class="course-compact-body">
-                <h4>Ph.D. Mechanical Engineering</h4>
-                <p>Anna University Recognized Research Center in robotics, CAD/CAM &amp; manufacturing.</p>
-                <a href="mech.html" target="_blank" class="course-compact-btn">
-                  <span>Explore Department</span> <i class="bi bi-arrow-right"></i>
-                </a>
-              </div>
-            </article>
+            </div>
+            <div class="course-list">
+              <a href="civil.html" class="course-list-item">
+                <span class="course-list-number">01</span><span class="course-list-name">Ph.D. Civil Engineering</span><i class="bi bi-arrow-up-right"></i>
+              </a>
+              <a href="computerscience.html" class="course-list-item">
+                <span class="course-list-number">02</span><span class="course-list-name">Ph.D. Computer Science &amp; Engineering</span><i class="bi bi-arrow-up-right"></i>
+              </a>
+              <a href="eee.html" class="course-list-item">
+                <span class="course-list-number">03</span><span class="course-list-name">Ph.D. Electrical &amp; Electronics Engineering</span><i class="bi bi-arrow-up-right"></i>
+              </a>
+              <a href="ece.html" class="course-list-item">
+                <span class="course-list-number">04</span><span class="course-list-name">Ph.D. Electronics &amp; Communication Engineering</span><i class="bi bi-arrow-up-right"></i>
+              </a>
+              <a href="mech.html" class="course-list-item">
+                <span class="course-list-number">05</span><span class="course-list-name">Ph.D. Mechanical Engineering</span><i class="bi bi-arrow-up-right"></i>
+              </a>
+            </div>
+            <div class="course-category-note"><i class="bi bi-info-circle"></i> Research pathways are available through the respective departments.</div>
           </div>
 
         </div>
-
       </div>
-
-    </section><!-- /Featured Programs Section -->
+    </section><!-- /Courses Offered Section -->
 
 
     <!-- Featured Posts Section -->
@@ -3366,7 +3384,7 @@
       <div id="brochureOptions" class="brochure-options d-none">
         <a href="./IIET BROCHURE.pdf" target="_blank" class="btn btn-danger">IIET</a>
         <a href="./placement brochure.pdf" target="_blank" class="btn btn-danger">Placement</a>
-        <a href="./MSEC BROCHURE 2025.pdf" target="_blank" class="btn btn-danger">MSEC</a>
+        <a href="./MSEC BROCHURE 2026.pdf" target="_blank" class="btn btn-danger">MSEC</a>
       </div>
     </div>
 
@@ -3391,22 +3409,6 @@
     </div>
     <!-- <button class="campus-tour-btn" onclick="window.open('./app-files', '_blank')">Campus Tour</button> -->
 
-    <!-- Admission Popup -->
-    <div id="admissionPopup" class="popup-overlay">
-      <div class="popup-content" style="max-width: 440px; width: 90%; margin: auto;">
-        <button class="popup-close" onclick="closePopup()">×</button>
-
-        <a href="https://msec.edu.in/admission2026/" class="popup-link">
-          <picture>
-            <!-- Mobile Image -->
-            <source srcset="assets/img/jaiakash.jpeg" media="(max-width: 768px)">
-            <!-- Desktop Image -->
-            <img src="assets/img/jaiakash.jpeg" alt="Admissions Open 2026-2027" class="popup-img"
-              style="max-height: 80vh; width: 100%; object-fit: contain; border-radius: 10px;" />
-          </picture>
-        </a>
-      </div>
-    </div>
 
     <footer id="footer" class="footer position-relative dark-background">
 
@@ -3607,8 +3609,10 @@
 
           const departments = [
             { name: "B.Tech. Artificial Intelligence & Data Science", href: "aids.html" },
+            { name: "B.Tech. Artificial Intelligence & Machine Learning", href: "aiml.html" },
             { name: "B.E. Civil Engineering", href: "civil.html" },
             { name: "B.E. Computer Science and Engineering", href: "computerscience.html" },
+            { name: "B.E. Computer Science & Engineering (Cybersecurity)", href: "cybersec.html" },
             { name: "B.E. Electrical and Electronics Engineering", href: "eee.html" },
             { name: "B.E. Electronics and Communication Engineering", href: "ece.html" },
             { name: "B.Tech. Information Technology", href: "informationtechnology.html" },
@@ -3920,17 +3924,6 @@
     </script>
 
 
-    <script>
-      window.addEventListener("load", function () {
-        setTimeout(() => {
-          document.getElementById("admissionPopup").style.display = "flex";
-        }, 500); // delay for smooth load
-      });
-
-      function closePopup() {
-        document.getElementById("admissionPopup").style.display = "none";
-      }
-    </script>
 
 
 
